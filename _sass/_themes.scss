@@ -6,14 +6,14 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{$white-color};
+  --global-bg-color: #{$lw-bg-color};
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  // Links in the page content: the purple of the Mila logo, 9.3:1 contrast on white.
-  --global-link-color: #662e7d;
-  --global-hover-color: #{$purple-color};
+  --global-text-color: #{$lw-text-color};
+  --global-text-color-light: #{$lw-text-color-light};
+  --global-theme-color: #{$lw-accent-color};
+  // Links in the page content: LessWrong's link green.
+  --global-link-color: #{$lw-link-color};
+  --global-hover-color: #{$lw-accent-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -84,10 +84,10 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color-dark-mode};
-  // The Mila purple (hsl 283 46% 34%) lightened to 70%, 6.6:1 contrast on the dark background.
-  --global-link-color: #c18fd6;
-  --global-hover-color: #{$purple-color-dark-mode};
+  --global-theme-color: #{$lw-accent-color-dark-mode};
+  // A lighter version of the link green, for the dark background.
+  --global-link-color: #{$lw-link-color-dark-mode};
+  --global-hover-color: #{$lw-accent-color-dark-mode};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-light};
   --global-footer-text-color: #{$grey-color-dark};

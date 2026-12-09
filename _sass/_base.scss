@@ -49,7 +49,7 @@ table.table a {
   }
 }
 
-// Links in the page content use the Mila purple (--global-link-color, per theme in
+// Links in the page content use the link green (--global-link-color, per theme in
 // _themes.scss), also on hover.
 [role="main"] a:not(.btn):not(.badge) {
   color: var(--global-link-color);
@@ -219,6 +219,51 @@ ul.task-list input[type="checkbox"] {
 
 .profile.float-left {
   margin-right: 1rem;
+}
+
+// Photo beside the name in the page header (profile align: header)
+.post-header.post-header-with-photo {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  margin-bottom: 1.5rem;
+
+  .profile.profile-header {
+    order: 2; // photo on the right, name on the left
+    flex: 0 0 auto;
+    width: 150px;
+    margin: 0;
+    float: none;
+  }
+
+  .post-header-text {
+    flex: 1 1 auto;
+    min-width: 0;
+
+    .post-title {
+      margin-bottom: 0.35rem;
+    }
+
+    .desc {
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    gap: 1.25rem;
+
+    .profile.profile-header {
+      width: 110px;
+    }
+  }
+}
+
+// Photo centered above the bio (profile align: center)
+.profile.profile-center {
+  float: none;
+  width: 100%;
+  max-width: 260px;
+  margin: 0.5rem auto 1.75rem;
 }
 
 // Draggable photo with the bio re-flowing around it (assets/js/profile-interactions.js)

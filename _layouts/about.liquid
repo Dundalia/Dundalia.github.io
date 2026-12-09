@@ -1,24 +1,11 @@
 ---
 layout: default
 ---
-<div class="post about-page">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
-  <article>
+{% capture profile_block %}
     {% if page.profile %}
       <div
-        class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}"
-        {% if page.profile.draggable %}
+        class="profile {% if page.profile.align == 'header' %}profile-header{% elsif page.profile.align == 'center' %}profile-center{% elsif page.profile.align == 'left' %}float-left{% else %}float-right{% endif %}"
+        {% if page.profile.draggable and page.profile.align != 'center' and page.profile.align != 'header' %}
           data-draggable="true"
         {% endif %}
         {% if page.profile.ascii_hover %}
@@ -54,6 +41,29 @@ layout: default
         {% endif %}
       </div>
     {% endif %}
+{% endcapture %}
+{% assign profile_in_header = false %}
+{% if page.profile and page.profile.align == 'header' %}
+  {% assign profile_in_header = true %}
+{% endif %}
+<div class="post about-page">
+  <header class="post-header{% if profile_in_header %} post-header-with-photo{% endif %}">
+    {% if profile_in_header %}{{ profile_block }}{% endif %}
+    <div class="post-header-text">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      <p class="desc">{{ page.subtitle }}</p>
+    </div>
+  </header>
+
+  <article>
+    {% unless profile_in_header %}{{ profile_block }}{% endunless %}
 
     <div class="clearfix">{{ content }}</div>
 

@@ -5,7 +5,7 @@ permalink: /
 subtitle: davide.baldelli@mila.quebec - davide.baldelli@etud.polymtl.ca
 
 profile:
-  align: right
+  align: header # header: the photo sits beside the name; left or right: the bio wraps around the photo; center: the photo sits above the bio
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   draggable: true # the photo can be dragged and the bio re-wraps around it
@@ -13,11 +13,6 @@ profile:
   tilt: true # the photo tilts toward the cursor with a light glare
   holo: true # with tilt, a holographic foil shows on the photo while hovered
   holo_mask: prof_pic_holo_mask.png # keeps the foil on the background (opaque = foil), from assets/img/
-  more_info: >
-    <p><a href='https://mila.quebec' target='_blank' rel='noopener'>MILA</a><br>
-    <a href='https://www.polymtl.ca' target='_blank' rel='noopener'>Polytechnique Montréal</a><br>
-    <a href='https://chandar-lab.github.io' target='_blank' rel='noopener'>Chandar Research Lab</a><br>
-    <a href='http://www.labowest.ca' target='_blank' rel='noopener'>LAMA-WeST Lab</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -66,7 +61,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, I’m Davide 😊. I’m a PhD student at Mila and Polytechnique Montréal, advised by [Sarath Chandar](https://scholar.google.com/citations?hl=en&user=yxWtZLAAAAAJ) and [Amal Zouaq](https://scholar.google.com/citations?hl=en&user=lqDGv9YAAAAJ). I’m also a [MATS 10.1](https://www.matsprogram.org/) fellow in the [LawZero](https://lawzero.org/en) stream, supervised by [Damiano Fornasiere](https://damianofornasiere.github.io/) and [Mirko Bronzi](https://mirkobronzi.altervista.org/).
+Hi, I’m Davide 😊. I’m a PhD student at Mila and Polytechnique Montréal, advised by [Sarath Chandar](https://scholar.google.com/citations?hl=en&user=yxWtZLAAAAAJ) ([lab](https://chandar-lab.github.io)) and [Amal Zouaq](https://scholar.google.com/citations?hl=en&user=lqDGv9YAAAAJ) ([lab](https://labowest.ca)). I’m also a [MATS 10.1](https://www.matsprogram.org/) fellow in the [LawZero](https://lawzero.org/en) stream, supervised by [Damiano Fornasiere](https://damianofornasiere.github.io/) and [Mirko Bronzi](https://mirkobronzi.altervista.org/).
 
 Since the beginning of my PhD, I’ve worked on [LLMs for CAD generation](https://chandar-lab.github.io/cadmium-website/), [memory for LLM agents](https://arxiv.org/abs/2601.06973), [probabilistic calibration in LLMs](https://arxiv.org/abs/2605.11845), and [neural activity control in LLMs](https://arxiv.org/abs/2610.20179). Before that, I worked on [re-ranking in information retrieval](https://arxiv.org/abs/2403.17759).
 
