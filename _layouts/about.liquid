@@ -57,6 +57,40 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
+    {% if page.experiences %}
+      <section class="about-experiences" aria-labelledby="experiences-heading">
+        <h2 id="experiences-heading">EXPERIENCES</h2>
+        <ul class="about-experiences-list">
+          {% for experience in page.experiences %}
+            <li>
+              <div class="about-experiences-logos">
+                {% for organization in experience.organizations %}
+                  {% if organization.logo %}
+                    <img src="{{ organization.logo | relative_url | escape }}" alt="" loading="lazy">
+                  {% endif %}
+                {% endfor %}
+              </div>
+              <div>
+                <div class="about-experiences-meta">
+                  <strong class="about-experiences-organizations">
+                    {% if experience.title %}
+                      <span>{{ experience.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+                    {% else %}
+                      {% for organization in experience.organizations %}
+                        <a href="{{ organization.url | escape }}">{{ organization.name | escape }}</a>
+                      {% endfor %}
+                    {% endif %}
+                  </strong>
+                  <span class="about-experiences-dates">{{ experience.dates | escape }}</span>
+                </div>
+                <div>{{ experience.role | escape }}</div>
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>

@@ -22,6 +22,39 @@ profile:
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
+experiences:
+  - role: Research Fellow (10.0 and 10.1)
+    dates: Jun 2026 – Present
+    title: "[MATS](https://www.matsprogram.org/) in [LawZero](https://lawzero.org/en) Stream"
+    organizations:
+      - name: MATS
+        url: https://www.matsprogram.org/
+        logo: /assets/img/experiences/mats.png
+      - name: LawZero stream
+        url: https://lawzero.org/en
+        logo: /assets/img/experiences/lawzero.png
+  - role: PhD Student in Computer Engineering
+    dates: Jan 2025 – Present
+    title: "[Mila](https://mila.quebec/en) & [Polytechnique Montréal](https://www.polymtl.ca/en)"
+    organizations:
+      - name: Mila
+        url: https://mila.quebec/en
+        logo: /assets/img/experiences/mila.png
+      - name: Polytechnique Montréal
+        url: https://www.polymtl.ca/en
+  - role: Research Intern
+    dates: Mar – Aug 2023
+    organizations:
+      - name: National Institute of Informatics (NII)
+        url: https://www.nii.ac.jp/en/
+        logo: /assets/img/experiences/nii.png
+  - role: MSc in Artificial Intelligence
+    dates: Sep 2021 – Oct 2023
+    organizations:
+      - name: University of Bologna
+        url: https://www.unibo.it/en
+        logo: /assets/img/experiences/unibo.png
+
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
@@ -33,12 +66,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, I’m Davide 😊. I am a second-year PhD student at MILA and Polytechnique Montréal, advised by [Sarath Chandar](https://scholar.google.com/citations?hl=en&user=yxWtZLAAAAAJ) and [Amal Zouaq](https://scholar.google.com/citations?hl=en&user=lqDGv9YAAAAJ). 
+Hi, I’m Davide 😊. I’m a PhD student at Mila and Polytechnique Montréal, advised by [Sarath Chandar](https://scholar.google.com/citations?hl=en&user=yxWtZLAAAAAJ) and [Amal Zouaq](https://scholar.google.com/citations?hl=en&user=lqDGv9YAAAAJ). I’m also a [MATS 10.1](https://www.matsprogram.org/) fellow in the [LawZero](https://lawzero.org/en) stream, supervised by [Damiano Fornasiere](https://damianofornasiere.github.io/) and [Mirko Bronzi](https://mirkobronzi.altervista.org/).
 
-I am currently participating in [MATS 10.1](https://www.matsprogram.org/), an AI safety fellowship, in the [LawZero](https://lawzero.org/en) stream, where I am mentored by [Damiano Fornasiere](https://damianofornasiere.github.io/) and [Mirko Bronzi](https://mirkobronzi.altervista.org/). We are working on introspection capabilities in language models.
+Since the beginning of my PhD, I’ve worked on [LLMs for CAD generation](https://chandar-lab.github.io/cadmium-website/), [memory for LLM agents](https://arxiv.org/abs/2601.06973), [probabilistic calibration in LLMs](https://arxiv.org/abs/2605.11845), and [neural activity control in LLMs](https://arxiv.org/abs/2610.20179). Before that, I worked on [re-ranking in information retrieval](https://arxiv.org/abs/2403.17759).
 
-Since the beginning of my PhD, I have worked on [language models for computer-aided design](https://chandar-lab.github.io/cadmium-website/), including building a large annotated CAD dataset and fine-tuning open-source code LLMs for text-driven sequential CAD generation. I then focused on [memory for language-model agents](https://arxiv.org/abs/2601.06973), studying why standard chat-based agents cannot reliably generate and retain private secret state across interactions (for example, why they cannot properly play Hangman). More recently, I have worked on [probabilistic calibration](https://arxiv.org/abs/2605.11845), addressing the problem that language models are often poorly calibrated random samplers through fine-tuning methods.
+I’m currently interested in **faithfulness and monitorability** in language models, as well as **white-box monitoring** and, more broadly, **mechanistic interpretability** of language models.
 
-Previously, I was a researcher at the National Institute of Informatics (Tokyo) under the supervision of [Akiko Aizawa](https://scholar.google.com/citations?user=JQy5hPoAAAAJ&hl=en), where I built an (at the time) [state-of-the-art passage reranker](https://arxiv.org/abs/2403.17759). I received an MSc in Artificial Intelligence from the University of Bologna in October 2023, where I was supervised by [Paolo Torroni](https://scholar.google.com/citations?hl=en&user=uOZZjwsAAAAJ).
+I’ve recently started mentoring at [SPAR](https://sparai.org/) and plan to do more mentoring soon. Feel free to reach out!
 
 <!-- [Download my CV (PDF)](https://dundalia.github.io/CV/cv.pdf){: target="_blank" rel="noopener"} -->

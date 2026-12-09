@@ -724,6 +724,65 @@ footer.sticky-bottom {
     margin-top: 4rem;
   }
 
+  .about-experiences {
+    clear: both;
+  }
+
+  .about-experiences-list {
+    display: grid;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0.3rem 0 0;
+
+    li {
+      display: grid;
+      grid-template-columns: 3.5rem minmax(0, 1fr);
+      align-items: center;
+      gap: 0.75rem;
+    }
+  }
+
+  .about-experiences-logos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    height: 2.5rem;
+    padding: 0.25rem;
+    background-color: #fff;
+    border-radius: 0.35rem;
+
+    img {
+      flex: 0 1 auto;
+      min-height: 0;
+      max-height: 100%;
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .about-experiences-meta {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0 0.75rem;
+  }
+
+  .about-experiences-organizations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.625rem;
+  }
+
+  .about-experiences-dates {
+    margin-inline-start: auto;
+    color: var(--global-text-color-light);
+    text-align: right;
+    white-space: nowrap;
+  }
+
   // Same heading-to-content gap as the news table (its cells have 0.3rem padding)
   .publications {
     margin-top: 0;
@@ -916,6 +975,20 @@ footer.sticky-bottom {
 
       .title {
         font-weight: bolder;
+        font-style: italic;
+      }
+
+      .title-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+
+        .venue {
+          flex-shrink: 0;
+          white-space: nowrap;
+          color: var(--global-text-color-light);
+        }
       }
 
       .author {
@@ -929,8 +1002,8 @@ footer.sticky-bottom {
         }
 
         > em {
-          border-bottom: 1px solid;
           font-style: normal;
+          font-weight: bold;
         }
 
         > span.more-authors {
@@ -946,18 +1019,43 @@ footer.sticky-bottom {
       }
 
       .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.4rem;
+
+        // Soft, borderless pills with an icon and a label
         a.btn {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.4rem;
+          margin: 0;
+          padding: 0.2rem 0.75rem;
+          font-size: 0.8rem;
+          line-height: 1.4;
+          text-transform: none;
+          letter-spacing: 0.01em;
           color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+          background-color: color-mix(in srgb, var(--global-text-color) 8%, transparent);
+          border: none;
+          border-radius: 999px;
+          box-shadow: none;
+          transition:
+            background-color 0.15s ease,
+            color 0.15s ease;
+
+          i {
+            font-size: 0.9em;
+            opacity: 0.75;
+          }
 
           &:hover {
             color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
+            background-color: color-mix(in srgb, var(--global-theme-color) 16%, transparent);
+
+            i {
+              opacity: 1;
+            }
           }
         }
         a.award.btn {
