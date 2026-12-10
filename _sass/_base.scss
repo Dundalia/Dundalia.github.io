@@ -4,6 +4,11 @@
 
 // Typography
 
+// Base text size: every rem-based size on the site scales from this (16px → 18px).
+html {
+  font-size: 112.5%;
+}
+
 p,
 h1,
 h2,
@@ -49,7 +54,7 @@ table.table a {
   }
 }
 
-// Links in the page content use the link green (--global-link-color, per theme in
+// Links in the page content use the link red (--global-link-color, per theme in
 // _themes.scss), also on hover.
 [role="main"] a:not(.btn):not(.badge) {
   color: var(--global-link-color);

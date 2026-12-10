@@ -6,14 +6,14 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{$lw-bg-color};
+  --global-bg-color: #{$site-bg-color};
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$lw-text-color};
-  --global-text-color-light: #{$lw-text-color-light};
-  --global-theme-color: #{$lw-accent-color};
-  // Links in the page content: LessWrong's link green.
-  --global-link-color: #{$lw-link-color};
-  --global-hover-color: #{$lw-accent-color};
+  --global-text-color: #{$site-text-color};
+  --global-text-color-light: #{$site-text-color-light};
+  --global-theme-color: #{$site-accent-color};
+  // Links in the page content: Oxford red.
+  --global-link-color: #{$site-link-color};
+  --global-hover-color: #{$site-accent-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -84,10 +84,10 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$lw-accent-color-dark-mode};
-  // A lighter version of the link green, for the dark background.
-  --global-link-color: #{$lw-link-color-dark-mode};
-  --global-hover-color: #{$lw-accent-color-dark-mode};
+  --global-theme-color: #{$site-accent-color-dark-mode};
+  // A lighter version of the link red, for the dark background.
+  --global-link-color: #{$site-link-color-dark-mode};
+  --global-hover-color: #{$site-accent-color-dark-mode};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-light};
   --global-footer-text-color: #{$grey-color-dark};

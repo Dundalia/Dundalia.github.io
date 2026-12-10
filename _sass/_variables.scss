@@ -36,14 +36,14 @@ $black-color: #000000 !default;
 // Typography
 $serif-font-stack: warnock-pro, Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif !default;
 
-// LessWrong-like palette: warm off-white page, near-black text, green links
-$lw-bg-color: #fcfbf8;
-$lw-text-color: #212121;
-$lw-text-color-light: #757575;
-$lw-link-color: #327e09; // LessWrong's link green, 4.9:1 contrast on the page
-$lw-accent-color: #5f9b65; // LessWrong's sage green, for accents and hovers
-$lw-link-color-dark-mode: #8cc07a;
-$lw-accent-color-dark-mode: #7faf83;
+// Site palette: warm off-white page, near-black text, Oxford red links
+$site-bg-color: #fcfbf8;
+$site-text-color: #212121;
+$site-text-color-light: #757575;
+$site-link-color: #9b2335; // Oxford red, 7.5:1 contrast on the page
+$site-accent-color: #a63a4c; // lighter red, for accents and hovers
+$site-link-color-dark-mode: #ec8e9c;
+$site-accent-color-dark-mode: #e07c8c;
 
 // Theme colors
 

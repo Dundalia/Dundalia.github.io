@@ -28,6 +28,12 @@ experiences:
       - name: LawZero stream
         url: https://lawzero.org/en
         logo: /assets/img/experiences/lawzero.png
+  - role: Participant (ARENA 7.0)
+    dates: Jan – Feb 2026
+    organizations:
+      - name: ARENA
+        url: https://www.arena.education/
+        logo: /assets/img/experiences/arena.png
   - role: PhD Student in Computer Engineering
     dates: Jan 2025 – Present
     title: "[Mila](https://mila.quebec/en) & [Polytechnique Montréal](https://www.polymtl.ca/en)"
