@@ -51,7 +51,10 @@
     <div class="title-row">
       <div class="title">{{ entry.title }}</div>
       {% if entry.abbr %}
-        <div class="venue">{{ entry.abbr }}{% unless entry.abbr == 'Preprint' %} {{ entry.year }}{% endunless %}</div>
+        <div class="venue">
+          {{- entry.abbr }}{% unless entry.abbr == 'Preprint' %} {{ entry.year }}{% endunless %}
+          {%- if entry.presentation %} ({{ entry.presentation }}){% endif -%}
+        </div>
       {% endif %}
     </div>
     <!-- Author -->

@@ -73,6 +73,6 @@ Since the beginning of my PhD, I’ve worked on [LLMs for CAD generation](https:
 
 I’m currently interested in **faithfulness and monitorability** in language models, as well as **white-box monitoring** and, more broadly, **mechanistic interpretability** of language models.
 
-I’ve recently started mentoring at [SPAR](https://sparai.org/) and plan to do more mentoring soon. Feel free to reach out!
+I’ve recently started mentoring at [SPAR](https://sparai.org/) and the [Fatima Fellowship](https://fatima.institute/), and plan to do more mentoring soon. Feel free to reach out!
 
 <!-- [Download my CV (PDF)](https://dundalia.github.io/CV/cv.pdf){: target="_blank" rel="noopener"} -->
