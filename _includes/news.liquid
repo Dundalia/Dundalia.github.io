@@ -27,3 +27,16 @@
     <p>No news so far...</p>
   {% endif %}
 </div>
+<script>
+  // Mark which edges of the scrollable news box have more content, for the edge fades.
+  document.querySelectorAll(".news-scrollable").forEach(function (box) {
+    function update() {
+      box.classList.toggle("can-scroll-up", box.scrollTop > 1);
+      box.classList.toggle("can-scroll-down", box.scrollTop + box.clientHeight < box.scrollHeight - 1);
+    }
+    box.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    if (document.fonts) document.fonts.ready.then(update);
+    update();
+  });
+</script>

@@ -1493,10 +1493,74 @@ ninja-keys::part(ninja-input-wrapper) {
 }
 
 // news
+// The scrollable news box shows it scrolls with two light cues: a hairline scrollbar
+// that is always visible, and a soft fade at whichever edge has more content (the
+// can-scroll-up / can-scroll-down classes come from the script in _includes/news.liquid).
+@property --news-fade-top {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --news-fade-bottom {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
 .news-scrollable {
   max-height: 14rem;
   overflow-y: auto;
   margin-bottom: 2.5rem;
+  padding-right: 0.75rem; // keeps the text clear of the scrollbar
+
+  // Fade the content near the edges, but never the 3px scrollbar strip on the right.
+  mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0,
+      #000 var(--news-fade-top),
+      #000 calc(100% - var(--news-fade-bottom)),
+      transparent 100%
+    ),
+    linear-gradient(#000, #000);
+  mask-size:
+    calc(100% - 3px) 100%,
+    3px 100%;
+  mask-position: left top, right top;
+  mask-repeat: no-repeat;
+  transition:
+    --news-fade-top 0.2s ease,
+    --news-fade-bottom 0.2s ease;
+
+  &.can-scroll-up {
+    --news-fade-top: 1.5rem;
+  }
+
+  &.can-scroll-down {
+    --news-fade-bottom: 3rem;
+  }
+
+  // Chrome and Safari: a 3px always-visible scrollbar.
+  &::-webkit-scrollbar {
+    width: 3px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: color-mix(in srgb, var(--global-text-color) 6%, transparent);
+    border-radius: 3px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--global-text-color) 25%, transparent);
+    border-radius: 3px;
+  }
+
+  // Firefox has no ::-webkit-scrollbar, only the standard (thin) scrollbar.
+  @supports not selector(::-webkit-scrollbar) {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--global-text-color) 25%, transparent) transparent;
+  }
 }
 
 // newsletter
