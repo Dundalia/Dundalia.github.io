@@ -833,6 +833,40 @@ footer.sticky-bottom {
     white-space: nowrap;
   }
 
+  // Phones: the dates don't fit beside longer titles, so each entry stacks as
+  // title, role, dates, with the logo aligned to the title.
+  @media (max-width: 575.98px) {
+    .about-experiences-list li {
+      grid-template-columns: 3rem minmax(0, 1fr);
+      align-items: start;
+    }
+
+    .about-experiences-logos {
+      height: 2.25rem;
+      margin-top: 0.15rem;
+    }
+
+    .about-experiences-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .about-experiences-meta {
+      display: contents;
+    }
+
+    .about-experiences-role {
+      order: 1;
+    }
+
+    .about-experiences-dates {
+      order: 2;
+      margin-inline-start: 0;
+      text-align: left;
+      font-size: 0.875em;
+    }
+  }
+
   // Same heading-to-content gap as the news table (its cells have 0.3rem padding)
   .publications {
     margin-top: 0;

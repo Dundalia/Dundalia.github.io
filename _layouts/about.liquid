@@ -80,7 +80,7 @@ layout: default
                   {% endif %}
                 {% endfor %}
               </div>
-              <div>
+              <div class="about-experiences-text">
                 <div class="about-experiences-meta">
                   <strong class="about-experiences-organizations">
                     {% if experience.title %}
@@ -93,7 +93,7 @@ layout: default
                   </strong>
                   <span class="about-experiences-dates">{{ experience.dates | escape }}</span>
                 </div>
-                <div>{{ experience.role | escape }}</div>
+                <div class="about-experiences-role">{{ experience.role | escape }}</div>
               </div>
             </li>
           {% endfor %}
@@ -103,9 +103,7 @@ layout: default
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">NEWS</a>
-      </h2>
+      <h2>NEWS</h2>
       {% include news.liquid limit=true %}
     {% endif %}
 
@@ -119,9 +117,7 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">PUBLICATIONS</a>
-      </h2>
+      <h2>PUBLICATIONS</h2>
       {% include selected_papers.liquid %}
     {% endif %}
 
